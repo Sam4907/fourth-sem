@@ -1,0 +1,38 @@
+{
+  "away_team": [
+    "str"
+  ],
+  "away_xg": [
+    "float"
+  ],
+  "away_xga": [
+    "float"
+  ],
+  "extra_stats": [
+    "dict"
+  ],
+  "home_team": [
+    "str"
+  ],
+  "home_xg": [
+    "float"
+  ],
+  "home_xga": [
+    "float"
+  ],
+  "match_id": [
+    "str"
+  ],
+  "page_url": [
+    "str"
+  ],
+  "round_name": [
+    "str"
+  ],
+  "source_path": [
+    "str"
+  ],
+  "utc_time": [
+    "str"
+  ]
+}

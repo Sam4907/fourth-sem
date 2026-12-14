@@ -1,0 +1,352 @@
+[
+  {
+    "match_id": "6106404",
+    "round_name": "1",
+    "utc_time": "2026-09-08T16:45:00Z",
+    "page_url": "/matches/aek-athens-vs-lask/2uc3cn",
+    "home_team": "AEK Athens",
+    "away_team": "LASK",
+    "home_xg": 1.71,
+    "away_xg": 0.72,
+    "home_xga": 0.72,
+    "away_xga": 1.71,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 42.0,
+        "away": 58.0
+      },
+      "total shots": {
+        "home": 9.0,
+        "away": 5.0
+      },
+      "shots on target": {
+        "home": 2.0,
+        "away": 1.0
+      },
+      "big chances": {
+        "home": 2.0,
+        "away": 2.0
+      },
+      "big chances missed": {
+        "home": 2.0,
+        "away": 2.0
+      }
+    }
+  },
+  {
+    "match_id": "6106295",
+    "round_name": "1",
+    "utc_time": "2026-09-08T16:45:00Z",
+    "page_url": "/matches/club-brugge-vs-aston-villa/2uxjqh",
+    "home_team": "Club Brugge",
+    "away_team": "Aston Villa",
+    "home_xg": 1.53,
+    "away_xg": 3.22,
+    "home_xga": 3.22,
+    "away_xga": 1.53,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 69.0,
+        "away": 31.0
+      },
+      "total shots": {
+        "home": 9.0,
+        "away": 7.0
+      },
+      "shots on target": {
+        "home": 4.0,
+        "away": 2.0
+      },
+      "big chances": {
+        "home": 1.0,
+        "away": 0.0
+      },
+      "big chances missed": {
+        "home": 0.0,
+        "away": 0.0
+      }
+    }
+  },
+  {
+    "match_id": "6106272",
+    "round_name": "1",
+    "utc_time": "2026-09-08T19:00:00Z",
+    "page_url": "/matches/borussia-dortmund-vs-villarreal/3b0joc",
+    "home_team": "Borussia Dortmund",
+    "away_team": "Villarreal",
+    "home_xg": 2.83,
+    "away_xg": 1.46,
+    "home_xga": 1.46,
+    "away_xga": 2.83,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 45.0,
+        "away": 55.0
+      },
+      "total shots": {
+        "home": 12.0,
+        "away": 9.0
+      },
+      "shots on target": {
+        "home": 5.0,
+        "away": 5.0
+      },
+      "big chances": {
+        "home": 4.0,
+        "away": 1.0
+      },
+      "big chances missed": {
+        "home": 2.0,
+        "away": 1.0
+      }
+    }
+  },
+  {
+    "match_id": "6106286",
+    "round_name": "1",
+    "utc_time": "2026-09-08T19:00:00Z",
+    "page_url": "/matches/manchester-city-vs-fc-porto/2qxjd0",
+    "home_team": "FC Porto",
+    "away_team": "Manchester City",
+    "home_xg": 0.28,
+    "away_xg": 2.32,
+    "home_xga": 2.32,
+    "away_xga": 0.28,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 41.0,
+        "away": 59.0
+      },
+      "total shots": {
+        "home": 5.0,
+        "away": 14.0
+      },
+      "shots on target": {
+        "home": 0.0,
+        "away": 5.0
+      },
+      "big chances": {
+        "home": 0.0,
+        "away": 3.0
+      },
+      "big chances missed": {
+        "home": 0.0,
+        "away": 1.0
+      }
+    }
+  },
+  {
+    "match_id": "6106311",
+    "round_name": "1",
+    "utc_time": "2026-09-08T19:00:00Z",
+    "page_url": "/matches/real-betis-vs-lille/2gib7i",
+    "home_team": "Lille",
+    "away_team": "Real Betis",
+    "home_xg": 0.83,
+    "away_xg": 1.8,
+    "home_xga": 1.8,
+    "away_xga": 0.83,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 40.0,
+        "away": 60.0
+      },
+      "total shots": {
+        "home": 1.0,
+        "away": 8.0
+      },
+      "shots on target": {
+        "home": 0.0,
+        "away": 4.0
+      },
+      "big chances": {
+        "home": 0.0,
+        "away": 1.0
+      },
+      "big chances missed": {
+        "home": 0.0,
+        "away": 0.0
+      }
+    }
+  },
+  {
+    "match_id": "6106242",
+    "round_name": "1",
+    "utc_time": "2026-09-08T19:00:00Z",
+    "page_url": "/matches/real-madrid-vs-inter/2gsapf",
+    "home_team": "Real Madrid",
+    "away_team": "Inter",
+    "home_xg": 2.76,
+    "away_xg": 1.83,
+    "home_xga": 1.83,
+    "away_xga": 2.76,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 42.0,
+        "away": 58.0
+      },
+      "total shots": {
+        "home": 10.0,
+        "away": 10.0
+      },
+      "shots on target": {
+        "home": 4.0,
+        "away": 4.0
+      },
+      "big chances": {
+        "home": 5.0,
+        "away": 4.0
+      },
+      "big chances missed": {
+        "home": 5.0,
+        "away": 3.0
+      }
+    }
+  },
+  {
+    "match_id": "6106264",
+    "round_name": "1",
+    "utc_time": "2026-09-09T16:45:00Z",
+    "page_url": "/matches/barcelona-vs-feyenoord/2xzyq9",
+    "home_team": "Barcelona",
+    "away_team": "Feyenoord",
+    "home_xg": 2.1,
+    "away_xg": 0.53,
+    "home_xga": 0.53,
+    "away_xga": 2.1,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 69.0,
+        "away": 31.0
+      },
+      "total shots": {
+        "home": 12.0,
+        "away": 1.0
+      },
+      "shots on target": {
+        "home": 5.0,
+        "away": 1.0
+      },
+      "big chances": {
+        "home": 1.0,
+        "away": 1.0
+      },
+      "big chances missed": {
+        "home": 0.0,
+        "away": 0.0
+      }
+    }
+  },
+  {
+    "match_id": "6106400",
+    "round_name": "1",
+    "utc_time": "2026-09-09T16:45:00Z",
+    "page_url": "/matches/viking-vs-vfb-stuttgart/2wms20",
+    "home_team": "VfB Stuttgart",
+    "away_team": "Viking",
+    "home_xg": 2.18,
+    "away_xg": 0.63,
+    "home_xga": 0.63,
+    "away_xga": 2.18,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 53.0,
+        "away": 47.0
+      },
+      "total shots": {
+        "home": 10.0,
+        "away": 4.0
+      },
+      "shots on target": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "big chances": {
+        "home": 1.0,
+        "away": 0.0
+      },
+      "big chances missed": {
+        "home": 1.0,
+        "away": 0.0
+      }
+    }
+  },
+  {
+    "match_id": "6106246",
+    "round_name": "1",
+    "utc_time": "2026-09-09T19:00:00Z",
+    "page_url": "/matches/liverpool-vs-atletico-madrid/2uigag",
+    "home_team": "Liverpool",
+    "away_team": "Atl\u00e9tico Madrid",
+    "home_xg": 1.62,
+    "away_xg": 0.91,
+    "home_xga": 0.91,
+    "away_xga": 1.62,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 40.0,
+        "away": 60.0
+      },
+      "total shots": {
+        "home": 8.0,
+        "away": 3.0
+      },
+      "shots on target": {
+        "home": 2.0,
+        "away": 1.0
+      },
+      "big chances": {
+        "home": 1.0,
+        "away": 0.0
+      },
+      "big chances missed": {
+        "home": 1.0,
+        "away": 0.0
+      }
+    }
+  },
+  {
+    "match_id": "6106237",
+    "round_name": "1",
+    "utc_time": "2026-09-09T19:00:00Z",
+    "page_url": "/matches/slovan-bratislava-vs-paris-saint-germain/22y3ra",
+    "home_team": "Paris Saint-Germain",
+    "away_team": "Slovan Bratislava",
+    "home_xg": 4.57,
+    "away_xg": 0.76,
+    "home_xga": 0.76,
+    "away_xga": 4.57,
+    "source_path": "pageProps.content.stats.Periods.All.stats[0].stats[1]",
+    "extra_stats": {
+      "ball possession": {
+        "home": 72.0,
+        "away": 28.0
+      },
+      "total shots": {
+        "home": 14.0,
+        "away": 6.0
+      },
+      "shots on target": {
+        "home": 7.0,
+        "away": 3.0
+      },
+      "big chances": {
+        "home": 2.0,
+        "away": 1.0
+      },
+      "big chances missed": {
+        "home": 1.0,
+        "away": 0.0
+      }
+    }
+  }
+]

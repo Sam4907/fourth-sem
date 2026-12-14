@@ -1,0 +1,48 @@
+{
+  "deduction": [
+    "NoneType"
+  ],
+  "draws": [
+    "int"
+  ],
+  "goalConDiff": [
+    "int"
+  ],
+  "id": [
+    "int"
+  ],
+  "idx": [
+    "int"
+  ],
+  "losses": [
+    "int"
+  ],
+  "name": [
+    "str"
+  ],
+  "ongoing": [
+    "NoneType"
+  ],
+  "pageUrl": [
+    "str"
+  ],
+  "played": [
+    "int"
+  ],
+  "pts": [
+    "int"
+  ],
+  "qualColor": [
+    "NoneType",
+    "str"
+  ],
+  "scoresStr": [
+    "str"
+  ],
+  "shortName": [
+    "str"
+  ],
+  "wins": [
+    "int"
+  ]
+}
