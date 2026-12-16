@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: ucl-winner-predictor
+Version: 0.1.0
+Summary: Dynamic UEFA Champions League winner prediction pipeline
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.31.0
+Requires-Dist: beautifulsoup4>=4.12.0
+Requires-Dist: pydantic>=2.6.0
+Requires-Dist: urllib3>=2.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"

@@ -1,0 +1,39 @@
+ucl-winner-predictor/
+├── .github/
+│   └── workflows/
+│       └── update_predictions.yml   # Cron job (e.g., Wed/Thu nights after UCL matchdays)
+├── config/
+│   ├── settings.yaml                # Simulation count (e.g., 10,000 runs), URLs, season ID
+│   └── team_mapping.json            # Canonical ID map: FotMob ID <-> Sports Elo ID
+├── data/
+│   ├── raw/                         # Unprocessed snapshots (optional/gitignored)
+│   ├── cache/
+│   │   └── ucl_match_xg.json        # Incremental cache so finished matches aren't re-scraped
+│   ├── history/
+│   │   └── predictions_2026-12-16.json  # Dated snapshots to chart probability swings over time
+│   └── latest/                      # Overwritten every run; read directly by your UI/API
+│       ├── ucl_standings.json
+│       ├── ucl_fixtures.json
+│       ├── european_club_elo.json
+│       └── ucl_predictions.json
+├── src/
+│   └── atq/
+│       ├── __init__.py
+│       ├── schemas.py               # All Pydantic models (StandingsRow, FixtureRow, EloTeamRow, PredictionRow)
+│       ├── ingest/
+│       │   ├── fotmob.py            # Your FotMob standings, fixtures & incremental xG scraper
+│       │   └── sports_elo.py        # Your Sports Elo SvelteKit parser
+│       ├── transform/
+│       │   ├── reconcile.py         # Joins FotMob teams with Sports Elo ratings + updates Elo post-match
+│       │   └── features.py          # Computes blended team strength (Elo + xG diff + home advantage)
+│       ├── model/
+│       │   ├── match_probs.py       # Win/Draw/Loss & Poisson goal probabilities from strength ratings
+│       │   └── simulate.py          # Monte Carlo engine (remaining league phase -> playoffs -> knockouts)
+│       └── pipeline.py              # Single entrypoint orchestrating ingest -> transform -> simulate -> save
+├── app/                             # Your live interface (Streamlit, FastAPI, or static frontend reading data/latest/)
+│   └── dashboard.py
+├── tests/
+│   ├── test_parsers.py              # Unit tests against saved HTML fixtures (so site changes don't silently break)
+│   └── test_simulation.py           # Sanity checks (e.g., all 36 teams' win probabilities sum to 100%)
+├── pyproject.toml                   # Dependencies & package metadata
+└── README.md

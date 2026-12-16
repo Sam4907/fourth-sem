@@ -1,0 +1,482 @@
+[
+  {
+    "elo_rank": 1,
+    "elo": 2082.0,
+    "team_id": "arsenal-fc",
+    "team_name": "Arsenal FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 2,
+    "elo": 2068.0,
+    "team_id": "bayern-m-nchen",
+    "team_name": "Bayern MÃ¼nchen",
+    "region": "Germany",
+    "last_match_date": "2026-09-18T12:00:00Z"
+  },
+  {
+    "elo_rank": 3,
+    "elo": 2045.0,
+    "team_id": "manchester-city-fc",
+    "team_name": "Manchester City FC",
+    "region": "England",
+    "last_match_date": "2026-10-11T12:00:00Z"
+  },
+  {
+    "elo_rank": 4,
+    "elo": 2031.0,
+    "team_id": "fc-barcelona",
+    "team_name": "FC Barcelona",
+    "region": "Spain",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 5,
+    "elo": 1983.0,
+    "team_id": "paris-saint-germain",
+    "team_name": "Paris Saint-Germain",
+    "region": "France",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 6,
+    "elo": 1965.0,
+    "team_id": "fc-internazionale-milano",
+    "team_name": "FC Internazionale Milano",
+    "region": "Italy",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 7,
+    "elo": 1963.0,
+    "team_id": "real-madrid",
+    "team_name": "Real Madrid",
+    "region": "Spain",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 8,
+    "elo": 1934.0,
+    "team_id": "liverpool-fc",
+    "team_name": "Liverpool FC",
+    "region": "England",
+    "last_match_date": "2026-10-11T12:00:00Z"
+  },
+  {
+    "elo_rank": 9,
+    "elo": 1933.0,
+    "team_id": "manchester-united-fc",
+    "team_name": "Manchester United FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 10,
+    "elo": 1928.0,
+    "team_id": "borussia-dortmund",
+    "team_name": "Borussia Dortmund",
+    "region": "Germany",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 11,
+    "elo": 1920.0,
+    "team_id": "brighton-hove-albion-fc",
+    "team_name": "Brighton & Hove Albion FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 12,
+    "elo": 1912.0,
+    "team_id": "aston-villa-fc",
+    "team_name": "Aston Villa FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 13,
+    "elo": 1898.0,
+    "team_id": "fc-porto",
+    "team_name": "FC Porto",
+    "region": "Portugal",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 14,
+    "elo": 1896.0,
+    "team_id": "sporting-cp",
+    "team_name": "Sporting CP",
+    "region": "Portugal",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 15,
+    "elo": 1893.0,
+    "team_id": "as-roma",
+    "team_name": "AS Roma",
+    "region": "Italy",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 16,
+    "elo": 1892.0,
+    "team_id": "brentford-fc",
+    "team_name": "Brentford FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 17,
+    "elo": 1889.0,
+    "team_id": "afc-bournemouth",
+    "team_name": "AFC Bournemouth",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 18,
+    "elo": 1886.0,
+    "team_id": "chelsea-fc",
+    "team_name": "Chelsea FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 19,
+    "elo": 1884.0,
+    "team_id": "atl-tico-madrid",
+    "team_name": "AtlÃ©tico Madrid",
+    "region": "Spain",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 20,
+    "elo": 1882.0,
+    "team_id": "bayer-04-leverkusen",
+    "team_name": "Bayer 04 Leverkusen",
+    "region": "Germany",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 21,
+    "elo": 1877.0,
+    "team_id": "newcastle-united-fc",
+    "team_name": "Newcastle United FC",
+    "region": "England",
+    "last_match_date": "2026-10-12T12:00:00Z"
+  },
+  {
+    "elo_rank": 22,
+    "elo": 1874.0,
+    "team_id": "sl-benfica",
+    "team_name": "SL Benfica",
+    "region": "Portugal",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 23,
+    "elo": 1874.0,
+    "team_id": "psv-eindhoven",
+    "team_name": "PSV Eindhoven",
+    "region": "Netherlands",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 24,
+    "elo": 1869.0,
+    "team_id": "galatasaray-i-stanbul",
+    "team_name": "Galatasaray Ä°stanbul",
+    "region": "Turkey",
+    "last_match_date": "2026-09-04T12:00:00Z"
+  },
+  {
+    "elo_rank": 25,
+    "elo": 1867.0,
+    "team_id": "juventus",
+    "team_name": "Juventus",
+    "region": "Italy",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 26,
+    "elo": 1867.0,
+    "team_id": "leeds-united-fc",
+    "team_name": "Leeds United FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 27,
+    "elo": 1864.0,
+    "team_id": "everton-fc",
+    "team_name": "Everton FC",
+    "region": "England",
+    "last_match_date": "2026-10-11T12:00:00Z"
+  },
+  {
+    "elo_rank": 28,
+    "elo": 1852.0,
+    "team_id": "ssc-napoli",
+    "team_name": "SSC Napoli",
+    "region": "Italy",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 29,
+    "elo": 1849.0,
+    "team_id": "crystal-palace-fc",
+    "team_name": "Crystal Palace FC",
+    "region": "England",
+    "last_match_date": "2026-10-11T12:00:00Z"
+  },
+  {
+    "elo_rank": 30,
+    "elo": 1847.0,
+    "team_id": "ac-milan",
+    "team_name": "AC Milan",
+    "region": "Italy",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 31,
+    "elo": 1838.0,
+    "team_id": "real-betis",
+    "team_name": "Real Betis",
+    "region": "Spain",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 32,
+    "elo": 1835.0,
+    "team_id": "rb-leipzig",
+    "team_name": "RB Leipzig",
+    "region": "Germany",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 33,
+    "elo": 1830.0,
+    "team_id": "vfb-stuttgart",
+    "team_name": "VfB Stuttgart",
+    "region": "Germany",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 34,
+    "elo": 1829.0,
+    "team_id": "nottingham-forest-fc",
+    "team_name": "Nottingham Forest FC",
+    "region": "England",
+    "last_match_date": "2026-10-11T12:00:00Z"
+  },
+  {
+    "elo_rank": 35,
+    "elo": 1827.0,
+    "team_id": "as-monaco-fc",
+    "team_name": "AS Monaco FC",
+    "region": "France",
+    "last_match_date": "2026-09-18T12:00:00Z"
+  },
+  {
+    "elo_rank": 36,
+    "elo": 1827.0,
+    "team_id": "saint-gilloise",
+    "team_name": "Saint-Gilloise",
+    "region": "Belgium",
+    "last_match_date": "2026-01-28T12:00:00Z"
+  },
+  {
+    "elo_rank": 37,
+    "elo": 1826.0,
+    "team_id": "lask-linz",
+    "team_name": "LASK Linz",
+    "region": "Austria",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 38,
+    "elo": 1826.0,
+    "team_id": "lille-osc",
+    "team_name": "Lille OSC",
+    "region": "France",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 39,
+    "elo": 1825.0,
+    "team_id": "celtic-fc",
+    "team_name": "Celtic FC",
+    "region": "Scotland",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 40,
+    "elo": 1818.0,
+    "team_id": "olympiacos-piraeus-fc",
+    "team_name": "Olympiacos Piraeus FC",
+    "region": "Greece",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 41,
+    "elo": 1818.0,
+    "team_id": "fulham-fc",
+    "team_name": "Fulham FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 42,
+    "elo": 1818.0,
+    "team_id": "ss-lazio",
+    "team_name": "SS Lazio",
+    "region": "Italy",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 43,
+    "elo": 1813.0,
+    "team_id": "como-1907",
+    "team_name": "Como 1907",
+    "region": "Italy",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 44,
+    "elo": 1813.0,
+    "team_id": "club-brugge",
+    "team_name": "Club Brugge",
+    "region": "Belgium",
+    "last_match_date": "2026-08-07T12:00:00Z"
+  },
+  {
+    "elo_rank": 45,
+    "elo": 1813.0,
+    "team_id": "tottenham-hotspur-fc",
+    "team_name": "Tottenham Hotspur FC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 46,
+    "elo": 1809.0,
+    "team_id": "olympique-lyonnais",
+    "team_name": "Olympique Lyonnais",
+    "region": "France",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 47,
+    "elo": 1809.0,
+    "team_id": "red-star-belgrade",
+    "team_name": "Red Star Belgrade",
+    "region": "Serbia",
+    "last_match_date": "2025-05-24T12:00:00Z"
+  },
+  {
+    "elo_rank": 48,
+    "elo": 1804.0,
+    "team_id": "west-ham-united-fc",
+    "team_name": "West Ham United FC",
+    "region": "England",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 49,
+    "elo": 1799.0,
+    "team_id": "atalanta-bergamo",
+    "team_name": "Atalanta Bergamo",
+    "region": "Italy",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 50,
+    "elo": 1797.0,
+    "team_id": "fc-rb-salzburg",
+    "team_name": "FC RB Salzburg",
+    "region": "Austria",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 51,
+    "elo": 1796.0,
+    "team_id": "sk-sturm-graz",
+    "team_name": "SK Sturm Graz",
+    "region": "Austria",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 52,
+    "elo": 1794.0,
+    "team_id": "sc-freiburg",
+    "team_name": "SC Freiburg",
+    "region": "Germany",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 53,
+    "elo": 1793.0,
+    "team_id": "sunderland-afc",
+    "team_name": "Sunderland AFC",
+    "region": "England",
+    "last_match_date": "2026-10-10T12:00:00Z"
+  },
+  {
+    "elo_rank": 54,
+    "elo": 1792.0,
+    "team_id": "fenerbah-e-i-stanbul",
+    "team_name": "FenerbahÃ§e Ä°stanbul",
+    "region": "Turkey",
+    "last_match_date": "2026-09-05T12:00:00Z"
+  },
+  {
+    "elo_rank": 55,
+    "elo": 1788.0,
+    "team_id": "feyenoord-rotterdam",
+    "team_name": "Feyenoord Rotterdam",
+    "region": "Netherlands",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 56,
+    "elo": 1781.0,
+    "team_id": "rc-lens",
+    "team_name": "RC Lens",
+    "region": "France",
+    "last_match_date": "2026-09-18T12:00:00Z"
+  },
+  {
+    "elo_rank": 57,
+    "elo": 1779.0,
+    "team_id": "villarreal-cf",
+    "team_name": "Villarreal CF",
+    "region": "Spain",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 58,
+    "elo": 1773.0,
+    "team_id": "stade-rennais-fc",
+    "team_name": "Stade Rennais FC",
+    "region": "France",
+    "last_match_date": "2026-09-19T12:00:00Z"
+  },
+  {
+    "elo_rank": 59,
+    "elo": 1773.0,
+    "team_id": "rangers-fc",
+    "team_name": "Rangers FC",
+    "region": "Scotland",
+    "last_match_date": "2026-09-20T12:00:00Z"
+  },
+  {
+    "elo_rank": 60,
+    "elo": 1766.0,
+    "team_id": "fk-bod-glimt",
+    "team_name": "FK BodÃ¸/Glimt",
+    "region": "Norway",
+    "last_match_date": "2026-03-17T12:00:00Z"
+  }
+]

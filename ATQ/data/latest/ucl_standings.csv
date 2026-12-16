@@ -1,0 +1,37 @@
+rank,ucl_tier,team_id,team_name,played,wins,draws,losses,goals_for,goals_against,goal_diff,points,xg_for,xg_against,xg_diff
+1,direct_r16,8633,Real Madrid,6,6,0,0,22,10,12,18,17.66,8.58,9.08
+2,direct_r16,8634,Barcelona,6,5,0,1,20,8,12,15,14.39,7.51,6.88
+3,direct_r16,9847,Paris Saint-Germain,6,4,2,0,23,8,15,14,16.04,10.71,5.33
+4,direct_r16,10171,Como,6,4,1,1,20,6,14,13,13.2,4.82,8.38
+5,direct_r16,8603,Real Betis,6,4,1,1,10,6,4,13,8.29,6.55,1.74
+6,direct_r16,9789,Borussia Dortmund,6,4,1,1,10,7,3,13,12.89,9.37,3.52
+7,direct_r16,8650,Liverpool,6,4,0,2,18,12,6,12,13.38,9.04,4.34
+8,direct_r16,9768,Sporting CP,6,3,2,1,10,6,4,11,12.08,7.43,4.65
+9,playoff_seeded,9825,Arsenal,6,3,2,1,11,8,3,11,13.08,8.21,4.87
+10,playoff_seeded,10252,Aston Villa,6,3,1,2,13,8,5,10,12.07,8.19,3.88
+11,playoff_seeded,8456,Manchester City,6,3,1,2,15,11,4,10,12.24,6.2,6.04
+12,playoff_seeded,8637,Galatasaray,6,3,1,2,12,12,0,10,5.83,11.87,-6.04
+13,playoff_seeded,8636,Inter,6,3,0,3,11,8,3,9,12.7,11.33,1.37
+14,playoff_seeded,9773,FC Porto,6,3,0,3,9,8,1,9,8.28,10.54,-2.26
+15,playoff_seeded,8342,Club Brugge,6,3,0,3,12,12,0,9,12.69,16.46,-3.77
+16,playoff_seeded,10205,Villarreal,6,3,0,3,13,16,-3,9,10.63,11.56,-0.93
+17,playoff_unseeded,8695,Fenerbahçe,6,2,3,1,9,13,-4,9,10.35,9.43,0.92
+18,playoff_unseeded,9823,Bayern München,6,2,2,2,16,12,4,8,12.74,6.6,6.14
+19,playoff_unseeded,9906,Atlético Madrid,6,2,2,2,7,6,1,8,8.31,7.42,0.89
+20,playoff_unseeded,10260,Manchester United,6,2,2,2,11,11,0,8,10.55,10.86,-0.31
+21,playoff_unseeded,9728,Shakhtar Donetsk,6,2,1,3,7,5,2,7,7.08,6.62,0.46
+22,playoff_unseeded,9977,LASK,6,2,1,3,12,12,0,7,10.6,12.34,-1.74
+23,playoff_unseeded,10269,VfB Stuttgart,6,2,1,3,7,7,0,7,10.07,6.92,3.15
+24,playoff_unseeded,8478,Viking,6,2,1,3,12,14,-2,7,7.93,13.83,-5.9
+25,eliminated,9875,Napoli,6,2,1,3,10,14,-4,7,7.62,13.78,-6.16
+26,eliminated,178475,RB Leipzig,6,2,1,3,9,13,-4,7,9.66,12.03,-2.37
+27,eliminated,8639,Lille,6,2,1,3,7,11,-4,7,6.79,7.34,-0.55
+28,eliminated,8402,Bodø/Glimt,6,2,1,3,5,13,-8,7,6.79,7.8,-1.01
+29,eliminated,8686,Roma,6,1,3,2,12,10,2,6,10.18,8.83,1.35
+30,eliminated,8588,Lens,6,2,0,4,9,19,-10,6,9.29,12.73,-3.44
+31,eliminated,8640,PSV Eindhoven,6,1,2,3,5,10,-5,5,9.07,12.63,-3.56
+32,eliminated,7787,Slavia Prague,6,1,1,4,10,13,-3,4,9.21,8.39,0.82
+33,eliminated,8563,AEK Athens,6,1,1,4,8,15,-7,4,8.08,11.37,-3.29
+34,eliminated,10235,Feyenoord,6,1,0,5,6,15,-9,3,5.85,10.35,-4.5
+35,eliminated,951893,Sabah FK,6,1,0,5,7,18,-11,3,7.73,20.7,-12.97
+36,eliminated,6019,Slovan Bratislava,6,0,0,6,1,22,-21,0,3.19,18.2,-15.01

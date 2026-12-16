@@ -1,0 +1,205 @@
+{
+  "arsenal": {
+    "fotmob_id": "9825",
+    "fotmob_name": "Arsenal",
+    "elo_id": "arsenal-fc",
+    "elo_name": "Arsenal FC",
+    "aliases": ["Arsenal", "Arsenal FC"]
+  },
+  "bayern-munich": {
+    "fotmob_id": "9823",
+    "fotmob_name": "Bayern München",
+    "elo_id": "bayern-m-nchen",
+    "elo_name": "Bayern München",
+    "aliases": ["Bayern München", "FC Bayern München", "Bayern Munich"]
+  },
+  "manchester-city": {
+    "fotmob_id": "8456",
+    "fotmob_name": "Manchester City",
+    "elo_id": "manchester-city-fc",
+    "elo_name": "Manchester City FC",
+    "aliases": ["Manchester City", "Manchester City FC"]
+  },
+  "barcelona": {
+    "fotmob_id": "8634",
+    "fotmob_name": "Barcelona",
+    "elo_id": "fc-barcelona",
+    "elo_name": "FC Barcelona",
+    "aliases": ["Barcelona", "FC Barcelona"]
+  },
+  "psg": {
+    "fotmob_id": "9847",
+    "fotmob_name": "Paris Saint-Germain",
+    "elo_id": "paris-saint-germain",
+    "elo_name": "Paris Saint-Germain",
+    "aliases": ["Paris Saint-Germain", "PSG"]
+  },
+  "inter": {
+    "fotmob_id": "8636",
+    "fotmob_name": "Inter",
+    "elo_id": "fc-internazionale-milano",
+    "elo_name": "FC Internazionale Milano",
+    "aliases": ["Inter", "Internazionale", "FC Internazionale Milano"]
+  },
+  "real-madrid": {
+    "fotmob_id": "8633",
+    "fotmob_name": "Real Madrid",
+    "elo_id": "real-madrid",
+    "elo_name": "Real Madrid",
+    "aliases": ["Real Madrid", "Real Madrid CF"]
+  },
+  "atletico-madrid": {
+  "fotmob_id": "9906",
+  "fotmob_name": "Atlético Madrid",
+  "elo_id": "atl-tico-madrid",
+  "elo_name": "Atlético Madrid",
+  "aliases": ["Atlético Madrid", "Atletico Madrid", "Club Atlético de Madrid"]
+},
+  "liverpool": {
+    "fotmob_id": "8650",
+    "fotmob_name": "Liverpool",
+    "elo_id": "liverpool-fc",
+    "elo_name": "Liverpool FC",
+    "aliases": ["Liverpool", "Liverpool FC"]
+  },
+  "aston-villa": {
+    "fotmob_id": "10252",
+    "fotmob_name": "Aston Villa",
+    "elo_id": "aston-villa-fc",
+    "elo_name": "Aston Villa FC",
+    "aliases": ["Aston Villa", "Aston Villa FC"]
+  },
+  "club-brugge": {
+    "fotmob_id": "8342",
+    "fotmob_name": "Club Brugge",
+    "elo_id": "club-brugge",
+    "elo_name": "Club Brugge",
+    "aliases": ["Club Brugge", "Club Brugge KV"]
+  },
+  "galatasaray": {
+    "fotmob_id": "8637",
+    "fotmob_name": "Galatasaray",
+    "elo_id": "galatasaray-i-stanbul",
+    "elo_name": "Galatasaray İstanbul",
+    "aliases": ["Galatasaray", "Galatasaray SK", "Galatasaray İstanbul"]
+  },
+  "feyenoord": {
+    "fotmob_id": "10235",
+    "fotmob_name": "Feyenoord",
+    "elo_id": "feyenoord-rotterdam",
+    "elo_name": "Feyenoord Rotterdam",
+    "aliases": ["Feyenoord", "Feyenoord Rotterdam"]
+  },
+  "fenerbahce": {
+    "fotmob_id": "8695",
+    "fotmob_name": "Fenerbahçe",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Fenerbahçe",
+      "Fenerbahce"
+    ]
+  },
+  "como": {
+    "fotmob_id": "10171",
+    "fotmob_name": "Como",
+    "elo_id": "como-1907",
+    "elo_name": "Como 1907",
+    "aliases": [
+      "Como",
+      "Como 1907"
+    ]
+  },
+  "lille": {
+    "fotmob_id": "8639",
+    "fotmob_name": "Lille",
+    "elo_id": "lille-osc",
+    "elo_name": "Lille OSC",
+    "aliases": [
+      "Lille",
+      "LOSC Lille",
+      "Lille OSC"
+    ]
+  },
+  "bod-glimt": {
+    "fotmob_id": "8402",
+    "fotmob_name": "Bodø/Glimt",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Bodø/Glimt",
+      "Bodo/Glimt",
+      "FK Bodø/Glimt"
+    ]
+  },
+  "viking": {
+    "fotmob_id": "8478",
+    "fotmob_name": "Viking",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Viking",
+      "Viking FK"
+    ]
+  },
+  "shakhtar-donetsk": {
+    "fotmob_id": "9728",
+    "fotmob_name": "Shakhtar Donetsk",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Shakhtar Donetsk",
+      "FC Shakhtar Donetsk"
+    ]
+  },
+  "lask": {
+    "fotmob_id": "9977",
+    "fotmob_name": "LASK",
+    "elo_id": "lask-linz",
+    "elo_name": "LASK Linz",
+    "aliases": [
+      "LASK",
+      "LASK Linz"
+    ]
+  },
+  "slavia-prague": {
+    "fotmob_id": "7787",
+    "fotmob_name": "Slavia Prague",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Slavia Prague",
+      "SK Slavia Prague"
+    ]
+  },
+  "aek-athens": {
+    "fotmob_id": "8563",
+    "fotmob_name": "AEK Athens",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "AEK Athens",
+      "AEK Athens F.C."
+    ]
+  },
+  "sabah": {
+    "fotmob_id": "951893",
+    "fotmob_name": "Sabah FK",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Sabah FK",
+      "Sabah"
+    ]
+  },
+  "slovan-bratislava": {
+    "fotmob_id": "6019",
+    "fotmob_name": "Slovan Bratislava",
+    "elo_id": "",
+    "elo_name": "",
+    "aliases": [
+      "Slovan Bratislava",
+      "ŠK Slovan Bratislava"
+    ]
+  }
+}
